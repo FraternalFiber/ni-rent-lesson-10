@@ -296,6 +296,12 @@ class Manager:
         Returns:
         -------
             float: Tax rounded to whole PLN.
+
+        Example:
+        ----
+            >>> manager = Manager(Parameters())
+            >>> manager.calculate_tax(year=2025, month=1, tax_rate=0.085)
+            638.0
         """
         total_income = sum(
             transfer.amount_pln
@@ -336,6 +342,12 @@ class Manager:
         Returns:
         -------
             float: The annual balance (transfers minus bills).
+
+        Example:
+        ----
+            >>> manager = Manager(Parameters())
+            >>> manager.get_annual_balance(year=2025)
+            6490.0
         """
         total_income = sum(
             transfer.amount_pln
